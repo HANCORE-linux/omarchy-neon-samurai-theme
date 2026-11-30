@@ -1,0 +1,169 @@
+/**
+ * @name Neon Samurai
+ * @version 1.0.0
+ * @description Light sage, ink and raspberry to match the Samurai wallpaper.
+ */
+
+:root {
+  --samurai-bg: #d5dab7;
+  --samurai-sidebar: #cfd5b3;
+  --samurai-surface: #d9debe;
+  --samurai-raised: #e3e7cf;
+  --samurai-selection: #b5b99c;
+  --samurai-text: #010101;
+  --samurai-secondary: #414141;
+  --samurai-muted: #525849;
+  --samurai-accent: #a72354;
+  --samurai-accent-hover: #8f1248;
+  --samurai-on-accent: #f5f6ec;
+  --samurai-error: #aa2e4a;
+  --samurai-success: #565c00;
+  --samurai-warning: #7b5700;
+}
+
+/* Cover Discord's light/dark presets with the same light theme. */
+.theme-light, .theme-dark, .theme-darker, .theme-midnight, .visual-refresh {
+  color-scheme: light;
+  --background-primary: var(--samurai-bg) !important;
+  --background-secondary: var(--samurai-sidebar) !important;
+  --background-secondary-alt: var(--samurai-sidebar) !important;
+  --background-tertiary: var(--samurai-sidebar) !important;
+  --background-floating: var(--samurai-raised) !important;
+  --background-accent: var(--samurai-selection) !important;
+  --background-base-low: var(--samurai-bg) !important;
+  --background-base-lower: var(--samurai-sidebar) !important;
+  --background-base-lowest: var(--samurai-sidebar) !important;
+  --background-base-tertiary: var(--samurai-sidebar) !important;
+  --background-surface-high: var(--samurai-surface) !important;
+  --background-surface-higher: var(--samurai-raised) !important;
+  --background-surface-highest: var(--samurai-raised) !important;
+  --background-code: var(--samurai-surface) !important;
+  --bg-base-secondary: var(--samurai-sidebar) !important;
+  --bg-base-tertiary: var(--samurai-sidebar) !important;
+  --bg-surface-raised: var(--samurai-raised) !important;
+  --bg-surface-overlay: var(--samurai-raised) !important;
+  --bg-overlay-2: var(--samurai-surface) !important;
+  --bg-overlay-3: var(--samurai-raised) !important;
+  --bg-brand: var(--samurai-accent) !important;
+  --background-mod-subtle: rgba(1, 1, 1, 0.04) !important;
+  --background-mod-strong: var(--samurai-selection) !important;
+  --background-modifier-accent: rgba(82, 88, 73, 0.22) !important;
+  --background-modifier-hover: rgba(1, 1, 1, 0.05) !important;
+  --background-modifier-active: rgba(167, 35, 84, 0.12) !important;
+  --background-modifier-selected: rgba(167, 35, 84, 0.10) !important;
+  --background-message-hover: rgba(1, 1, 1, 0.03) !important;
+  --background-message-highlight: var(--samurai-selection) !important;
+  --background-mentioned: rgba(167, 35, 84, 0.08) !important;
+  --background-mentioned-hover: rgba(167, 35, 84, 0.12) !important;
+  --border-faint: rgba(82, 88, 73, 0.18) !important;
+  --border-subtle: rgba(82, 88, 73, 0.30) !important;
+  --border-strong: var(--samurai-muted) !important;
+
+  --text-normal: var(--samurai-text) !important;
+  --text-default: var(--samurai-text) !important;
+  --text-primary: var(--samurai-text) !important;
+  --text-secondary: var(--samurai-secondary) !important;
+  --text-tertiary: var(--samurai-muted) !important;
+  --text-muted: var(--samurai-muted) !important;
+  --text-link: var(--samurai-accent) !important;
+  --text-brand: var(--samurai-accent) !important;
+  --header-primary: var(--samurai-text) !important;
+  --header-secondary: var(--samurai-secondary) !important;
+  --channels-default: var(--samurai-muted) !important;
+  --channel-icon: var(--samurai-muted) !important;
+  --interactive-normal: var(--samurai-secondary) !important;
+  --interactive-hover: var(--samurai-accent) !important;
+  --interactive-active: var(--samurai-accent-hover) !important;
+  --interactive-muted: var(--samurai-muted) !important;
+  --icon-primary: var(--samurai-secondary) !important;
+  --icon-secondary: var(--samurai-muted) !important;
+  --icon-tertiary: var(--samurai-muted) !important;
+
+  --brand-260: var(--samurai-accent) !important;
+  --brand-360: var(--samurai-accent) !important;
+  --brand-500: var(--samurai-accent) !important;
+  --brand-560: var(--samurai-accent-hover) !important;
+  --brand-600: var(--samurai-accent-hover) !important;
+  --control-brand-foreground: var(--samurai-accent) !important;
+  --control-brand-foreground-new: var(--samurai-accent) !important;
+  --control-background-primary-default: var(--samurai-accent) !important;
+  --control-text-primary-default: var(--samurai-on-accent) !important;
+  --button-filled-brand-background: var(--samurai-accent) !important;
+  --button-filled-brand-background-hover: var(--samurai-accent-hover) !important;
+  --button-filled-brand-text: var(--samurai-on-accent) !important;
+  --button-filled-brand-text-hover: var(--samurai-on-accent) !important;
+  --button-secondary-background: var(--samurai-selection) !important;
+  --button-secondary-background-hover: var(--samurai-sidebar) !important;
+  --button-secondary-text: var(--samurai-text) !important;
+  --button-danger-background: var(--samurai-error) !important;
+  --button-danger-text: var(--samurai-on-accent) !important;
+  --button-positive-background: var(--samurai-success) !important;
+  --button-positive-text: var(--samurai-on-accent) !important;
+
+  --chat-background-default: var(--samurai-bg) !important;
+  --chat-text-muted: var(--samurai-muted) !important;
+  --channeltextarea-background: var(--samurai-raised) !important;
+  --channel-text-area-placeholder: var(--samurai-muted) !important;
+  --input-background: var(--samurai-raised) !important;
+  --input-border: var(--samurai-muted) !important;
+  --input-placeholder-text: var(--samurai-muted) !important;
+  --deprecated-text-input-bg: var(--samurai-raised) !important;
+  --deprecated-text-input-border: var(--samurai-muted) !important;
+  --checkbox-background-checked: var(--samurai-accent) !important;
+  --checkbox-border-checked: var(--samurai-accent) !important;
+  --checkbox-background-default: var(--samurai-raised) !important;
+  --checkbox-border-default: var(--samurai-muted) !important;
+  --mention-background: rgba(167, 35, 84, 0.10) !important;
+  --mention-foreground: var(--samurai-accent-hover) !important;
+  --message-reacted-background: var(--samurai-selection) !important;
+  --message-reacted-text: var(--samurai-accent-hover) !important;
+  --menu-item-default-hover-bg: var(--samurai-accent) !important;
+  --menu-item-default-hover-color: var(--samurai-on-accent) !important;
+  --menu-item-danger-hover-bg: var(--samurai-error) !important;
+  --menu-item-danger-hover-color: var(--samurai-on-accent) !important;
+  --menu-item-danger-active-bg: var(--samurai-error) !important;
+  --menu-item-danger-active-color: var(--samurai-on-accent) !important;
+  --card-primary-bg: var(--samurai-surface) !important;
+  --card-background-default: var(--samurai-surface) !important;
+  --activity-card-background: var(--samurai-surface) !important;
+  --home-background: var(--samurai-bg) !important;
+  --modal-background: var(--samurai-raised) !important;
+  --modal-footer-background: var(--samurai-sidebar) !important;
+  --user-profile-overlay-background: var(--samurai-surface) !important;
+  --scrollbar-auto-thumb: var(--samurai-muted) !important;
+  --scrollbar-auto-track: transparent !important;
+  --scrollbar-thin-thumb: var(--samurai-muted) !important;
+  --scrollbar-thin-track: transparent !important;
+
+  --status-danger: var(--samurai-error) !important;
+  --status-negative: var(--samurai-error) !important;
+  --status-positive: var(--samurai-success) !important;
+  --status-success: var(--samurai-success) !important;
+  --status-warning: var(--samurai-warning) !important;
+  --text-negative: var(--samurai-error) !important;
+  --text-positive: var(--samurai-success) !important;
+  --text-warning: var(--samurai-warning) !important;
+  --text-feedback-negative: var(--samurai-error) !important;
+  --text-feedback-positive: var(--samurai-success) !important;
+  --text-feedback-warning: var(--samurai-warning) !important;
+  --notice-background-negative: var(--samurai-error) !important;
+  --notice-text-negative: var(--samurai-on-accent) !important;
+  --notice-background-positive: var(--samurai-success) !important;
+  --notice-text-positive: var(--samurai-on-accent) !important;
+  --notice-background-warning: var(--samurai-warning) !important;
+  --notice-text-warning: var(--samurai-on-accent) !important;
+  --radius-xs: 3px;
+  --radius-sm: 3px;
+  --radius-md: 3px;
+  --radius-lg: 3px;
+}
+
+::selection {
+  background: var(--samurai-accent);
+  color: var(--samurai-on-accent);
+}
+
+[role="dialog"], [role="menu"] {
+  border-radius: 3px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}

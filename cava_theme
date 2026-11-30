@@ -1,0 +1,14 @@
+# Neon Samurai: sage paper with a rising berry gradient.
+# cava -p ~/.config/omarchy/themes/neon-samurai/cava_theme
+
+[color]
+background = '#d5dab7'
+foreground = '#a72354'
+gradient = 1
+gradient_count = 6
+gradient_color_1 = '#525849'
+gradient_color_2 = '#65504d'
+gradient_color_3 = '#763d4f'
+gradient_color_4 = '#8f1248'
+gradient_color_5 = '#a72354'
+gradient_color_6 = '#d74279'

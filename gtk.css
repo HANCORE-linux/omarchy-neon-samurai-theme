@@ -1,0 +1,139 @@
+/* Neon Samurai — GTK 3/4 and libadwaita color roles. */
+@define-color background #d5dab7;
+@define-color foreground #010101;
+@define-color selection #b5b99c;
+@define-color accent #a72354;
+@define-color surface #d9debe;
+@define-color sidebar #cfd5b3;
+@define-color raised #e3e7cf;
+@define-color muted #525849;
+@define-color on_accent #f5f6ec;
+
+@define-color black #010101;
+@define-color red #aa2e4a;
+@define-color green #565c00;
+@define-color yellow #7b5700;
+@define-color blue #a72354;
+@define-color magenta #8f1248;
+@define-color cyan #1c1b00;
+@define-color white #d9debe;
+@define-color bright_black #525849;
+@define-color bright_red #aa2e4a;
+@define-color bright_green #565c00;
+@define-color bright_yellow #7b5700;
+@define-color bright_blue #a72354;
+@define-color bright_magenta #8f1248;
+@define-color bright_cyan #39390f;
+@define-color bright_white #f5f6ec;
+
+@define-color accent_bg_color @accent;
+@define-color accent_fg_color @on_accent;
+@define-color accent_color @accent;
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @surface;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @sidebar;
+@define-color sidebar_fg_color @foreground;
+@define-color sidebar_backdrop_color @sidebar;
+@define-color sidebar_shade_color alpha(@black, 0.08);
+@define-color secondary_sidebar_bg_color @background;
+@define-color secondary_sidebar_fg_color @foreground;
+@define-color secondary_sidebar_backdrop_color @background;
+@define-color secondary_sidebar_shade_color alpha(@black, 0.06);
+@define-color headerbar_bg_color @sidebar;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_backdrop_color @background;
+@define-color headerbar_shade_color alpha(@black, 0.10);
+@define-color headerbar_darker_shade_color alpha(@black, 0.14);
+@define-color card_bg_color @raised;
+@define-color card_fg_color @foreground;
+@define-color card_shade_color alpha(@black, 0.08);
+@define-color popover_bg_color @raised;
+@define-color popover_fg_color @foreground;
+@define-color popover_shade_color alpha(@black, 0.10);
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @on_accent;
+@define-color destructive_color @red;
+@define-color error_bg_color @red;
+@define-color error_fg_color @on_accent;
+@define-color error_color @red;
+@define-color success_bg_color @green;
+@define-color success_fg_color @on_accent;
+@define-color success_color @green;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @on_accent;
+@define-color warning_color @yellow;
+@define-color borders alpha(@muted, 0.4);
+
+/* GTK 3 applications still use these names. */
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @surface;
+@define-color theme_selected_bg_color @accent;
+@define-color theme_selected_fg_color @on_accent;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @muted;
+@define-color insensitive_base_color @surface;
+@define-color theme_unfocused_fg_color @foreground;
+@define-color theme_unfocused_text_color @foreground;
+@define-color theme_unfocused_bg_color @background;
+@define-color theme_unfocused_base_color @surface;
+@define-color theme_unfocused_selected_bg_color @selection;
+@define-color theme_unfocused_selected_fg_color @foreground;
+@define-color unfocused_insensitive_color @muted;
+@define-color unfocused_borders alpha(@muted, 0.25);
+@define-color content_view_bg @surface;
+@define-color text_view_bg @surface;
+
+window.background,
+messagedialog,
+alertdialog.background {
+  background-color: @window_bg_color;
+  color: @window_fg_color;
+}
+
+headerbar {
+  background-color: @headerbar_bg_color;
+  color: @headerbar_fg_color;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+}
+
+button:not(.circular), entry, spinbutton, searchbar,
+popover > contents, menu, .card {
+  border-radius: 3px;
+}
+
+entry:focus, spinbutton:focus {
+  border-color: @accent;
+}
+
+button.suggested-action {
+  background-image: none;
+  background-color: @accent;
+  color: @on_accent;
+}
+
+button.suggested-action:hover {
+  background-color: @magenta;
+}
+
+selection {
+  background-color: @accent;
+  color: @on_accent;
+}
+
+tooltip, toast {
+  background-color: @raised;
+  color: @foreground;
+  border-radius: 3px;
+}
+
+tooltip label {
+  color: @foreground;
+}
