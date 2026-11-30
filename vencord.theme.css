@@ -62,7 +62,9 @@
   --text-normal: var(--samurai-text) !important;
   --text-default: var(--samurai-text) !important;
   --text-primary: var(--samurai-text) !important;
+  --text-strong: var(--samurai-text) !important;
   --text-secondary: var(--samurai-secondary) !important;
+  --text-subtle: var(--samurai-secondary) !important;
   --text-tertiary: var(--samurai-muted) !important;
   --text-muted: var(--samurai-muted) !important;
   --text-link: var(--samurai-accent) !important;
@@ -73,11 +75,23 @@
   --channel-icon: var(--samurai-muted) !important;
   --interactive-normal: var(--samurai-secondary) !important;
   --interactive-hover: var(--samurai-accent) !important;
-  --interactive-active: var(--samurai-accent-hover) !important;
+  --interactive-active: var(--samurai-text) !important;
   --interactive-muted: var(--samurai-muted) !important;
+  --interactive-text-default: var(--samurai-secondary) !important;
+  --interactive-text-hover: var(--samurai-accent) !important;
+  --interactive-text-active: var(--samurai-text) !important;
+  --interactive-icon-default: var(--samurai-muted) !important;
+  --interactive-icon-hover: var(--samurai-accent) !important;
+  --interactive-icon-active: var(--samurai-accent) !important;
+  --interactive-background-hover: rgba(1, 1, 1, 0.05) !important;
+  --interactive-background-active: rgba(167, 35, 84, 0.12) !important;
+  --interactive-background-selected: rgba(167, 35, 84, 0.10) !important;
+  --icon-strong: var(--samurai-text) !important;
   --icon-primary: var(--samurai-secondary) !important;
   --icon-secondary: var(--samurai-muted) !important;
+  --icon-subtle: var(--samurai-muted) !important;
   --icon-tertiary: var(--samurai-muted) !important;
+  --icon-muted: var(--samurai-muted) !important;
 
   --brand-260: var(--samurai-accent) !important;
   --brand-360: var(--samurai-accent) !important;
@@ -166,4 +180,26 @@
 [role="dialog"], [role="menu"] {
   border-radius: 3px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Fix Discord Visual Refresh dark-mode unread channel names, icons & pills on light sage. */
+[class*="modeUnread"] [class*="name"],
+[class*="modeUnread"] [class*="channelName"] {
+  color: var(--samurai-text) !important;
+}
+
+[class*="modeUnread"] [class*="icon"],
+[class*="modeSelected"] [class*="icon"] {
+  color: var(--samurai-accent) !important;
+}
+
+[class*="modeSelected"] [class*="name"],
+[class*="modeSelected"] [class*="channelName"] {
+  color: var(--samurai-text) !important;
+}
+
+[class*="unread_"],
+[class*="unreadRelevant_"],
+[class*="pill_"] span[class*="item_"] {
+  background-color: var(--samurai-accent) !important;
 }
