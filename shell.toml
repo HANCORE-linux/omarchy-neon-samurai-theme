@@ -1,5 +1,6 @@
 # Neon Samurai: sage surfaces and a restrained raspberry accent.
 # Shell corner radius follows decoration.rounding in hyprland.lua.
+# Window shadows are a Hyprland setting too: decoration.shadow in hyprland.lua.
 
 [bar]
 background = "#d5dab7"
@@ -12,8 +13,8 @@ size-vertical = 28
 
 [hyprland]
 active-border-width = 2
-active-border = "rgb(ff2f78) rgb(000000) 135deg"
-active-border-foreground = "rgb(ff2f78)"
+active-border = "rgb(D22966)"
+active-border-foreground = "rgb(D22966)"
 
 [controls]
 normal-color = "#272727"
@@ -103,7 +104,6 @@ selected-border = "#6b6d5c"
 selected-border-alpha = 0.65
 
 [polkit]
-border-width = 1
 background = "#d9debe"
 background-alpha = 1.0
 text = "#010101"
@@ -116,7 +116,6 @@ scrim-alpha = 0.3
 accent = "#a72354"
 
 [lock]
-border-width = 1
 background = "#d5dab7"
 background-alpha = 1.0
 text = "#010101"
@@ -131,7 +130,7 @@ selection-alpha = 0.18
 
 [image-picker]
 text = "#010101"
-selected-border = "#a72354"
+selected-border = "hyprland.active-border"
 selected-border-alpha = 1.0
 unselected-border = "#525849"
 unselected-border-alpha = 0.65
