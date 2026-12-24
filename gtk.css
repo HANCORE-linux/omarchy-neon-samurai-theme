@@ -10,19 +10,19 @@
 @define-color on_accent #f5f6ec;
 
 @define-color black #010101;
-@define-color red #aa2e4a;
+@define-color red #a92d49;
 @define-color green #565c00;
-@define-color yellow #7b5700;
+@define-color yellow #7a5600;
 @define-color blue #a72354;
 @define-color magenta #8f1248;
 @define-color cyan #1c1b00;
 @define-color white #d9debe;
 @define-color bright_black #525849;
-@define-color bright_red #aa2e4a;
-@define-color bright_green #565c00;
-@define-color bright_yellow #7b5700;
-@define-color bright_blue #a72354;
-@define-color bright_magenta #8f1248;
+@define-color bright_red #931338;
+@define-color bright_green #444900;
+@define-color bright_yellow #634500;
+@define-color bright_blue #910042;
+@define-color bright_magenta #750038;
 @define-color bright_cyan #39390f;
 @define-color bright_white #f5f6ec;
 

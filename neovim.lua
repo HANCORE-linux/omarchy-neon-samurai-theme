@@ -18,9 +18,9 @@ return {
         bright_fg = "#010101",
         muted = "#525849",
 
-        red = "#aa2e4a",
+        red = "#a92d49",
         orange = "#864052",
-        yellow = "#7b5700",
+        yellow = "#7a5600",
         green = "#565c00",
         cyan = "#39390f",
         blue = "#a72354",
@@ -28,12 +28,12 @@ return {
         brown = "#6e2e3d",
 
         -- Darker variants keep syntax legible on the light editor surface.
-        bright_red = "#aa2e4a",
-        bright_yellow = "#7b5700",
-        bright_green = "#565c00",
+        bright_red = "#931338",
+        bright_yellow = "#634500",
+        bright_green = "#444900",
         bright_cyan = "#39390f",
-        bright_blue = "#a72354",
-        bright_purple = "#8f1248",
+        bright_blue = "#910042",
+        bright_purple = "#750038",
 
         accent = "#a72354",
         cursor = "#a72354",

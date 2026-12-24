@@ -26,11 +26,11 @@ Cycle wallpapers with `Super + Ctrl + W` or `omarchy theme bg next`.
 | ANSI | Role | Normal | ANSI | Bright / muted |
 |---|---|---|---|---|
 | 00 | Sage paper / Muted olive | `#D5DAB7` | 08 | `#525849` |
-| 01 | Error · Crimson | `#AA2E4A` | 09 | `#AA2E4A` |
-| 02 | Success · Olive | `#565C00` | 10 | `#565C00` |
-| 03 | Warning · Ochre | `#7B5700` | 11 | `#7B5700` |
-| 04 | Path · Raspberry | `#A72354` | 12 | `#A72354` |
-| 05 | Syntax · Magenta | `#8F1248` | 13 | `#8F1248` |
+| 01 | Error · Crimson | `#A92D49` | 09 | `#931338` |
+| 02 | Success · Olive | `#565C00` | 10 | `#444900` |
+| 03 | Warning · Ochre | `#7A5600` | 11 | `#634500` |
+| 04 | Path · Raspberry | `#A72354` | 12 | `#910042` |
+| 05 | Syntax · Magenta | `#8F1248` | 13 | `#750038` |
 | 06 | Info · Dark olive | `#1C1B00` | 14 | `#39390F` |
 | 07 | Text · Ink | `#010101` | 15 | `#010101` |
 
